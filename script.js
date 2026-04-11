@@ -102,25 +102,31 @@ document.addEventListener("click", async (e) => {
     }
   }
 });
-// search_input.addEventListener("keypress", async (e) => {
-//   if (e.key === "Enter") {
-//     try {
-//       prev = city;
-//       place = search_input.value.trim(); if (!place) {
-//         alert("Please enter a location.");
-//         return;
-//       }
 
-//       await fun(); // ✅ only call
+// same logic but on enter b=butten event 
+search_input.addEventListener("keypress", async (e) => {
+   if (e.key === "Enter") {
+    
+    try {
+      prev = city;
+      place = search_input.value.trim();
+      console.log(place)
 
-//     } catch (error) {
-//       alert(error.message || "Wrong location");
-//       place = prev;
-//     } finally {
-//       search_input.value = "";
-//     }
-//   }
-// });
+      if (!place) {
+        alert("Please enter a location.");
+        return;
+      }
+
+      await fun(); // ✅ only call
+
+    } catch (error) {
+      alert(error.message || "Wrong location");
+      place = prev;
+    } finally {
+      search_input.value = "";
+    }
+  }
+});
 
 //unit toggle animation...
 units.forEach((btn, index)=>{
@@ -252,7 +258,6 @@ else
 //main humidity
 humidity=Math.round(b.main.humidity)
  document.getElementById("humidity").innerText=humidity+" "+"%"; 
-
 
 
 //clouds

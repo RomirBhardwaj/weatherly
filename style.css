@@ -143,6 +143,7 @@ nav hr {
 }
 #nav-search-logo-div:hover {
   background-color: var(--bg-elevated);
+  outline:1px solid #8d8d8d;
 }
 #nav-search-container svg,
 #nav-browse-logo-div svg {
