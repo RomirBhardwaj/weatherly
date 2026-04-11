@@ -103,7 +103,7 @@ document.addEventListener("click", async (e) => {
   }
 });
 
-// same logic but on enter b=butten event 
+// same logic but on enter butten event 
 search_input.addEventListener("keypress", async (e) => {
    if (e.key === "Enter") {
     
