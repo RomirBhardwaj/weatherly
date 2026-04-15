@@ -374,11 +374,10 @@ position: relative;
   border-radius:8px;
   padding: 8px;
   margin-top:8px;
+  text-align: center;
   
 }
-.sidebar-headings{
-  text-align: center;
-}
+
 /* main */
 main {
   width: 100%;
